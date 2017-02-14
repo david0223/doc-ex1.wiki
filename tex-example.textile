@@ -1,1 +1,5 @@
 *Like, suuuper informative*
+
+* yes
+* mostly
+* C++
